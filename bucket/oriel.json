@@ -1,5 +1,5 @@
 {
-    "version": "0.1.37",
+    "version": "0.1.38",
     "description": "A free, open source browser for Windows: a column of tabs, spaces, Chrome extensions, ads and trackers blocked, no account. An unofficial port of Search, the browser for the Mac.",
     "homepage": "https://oriel.charstudio.app/",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/carpaaaaa/oriel/releases/download/v0.1.37/Oriel-Setup-0.1.37-x64.exe#/setup.exe",
-            "hash": "deb244037a9242e5440347ce55407516f17c377ae976061eec7a66941b92bffb"
+            "url": "https://github.com/carpaaaaa/oriel/releases/download/v0.1.38/Oriel-Setup-0.1.38-x64.exe#/setup.exe",
+            "hash": "1d15bb746fadcdb1d62d092168a7494b4f88e3fec1280c8b43540e4ccf1e35eb"
         },
         "arm64": {
-            "url": "https://github.com/carpaaaaa/oriel/releases/download/v0.1.37/Oriel-Setup-0.1.37-arm64.exe#/setup.exe",
-            "hash": "3a8b12e503eb2f394023e50d911e1bce682eaefb964d39f4620d10938388658a"
+            "url": "https://github.com/carpaaaaa/oriel/releases/download/v0.1.38/Oriel-Setup-0.1.38-arm64.exe#/setup.exe",
+            "hash": "e19652691d02eb08a79cd3859a78793bf42478cc27e0e60b57198bc800539475"
         }
     },
     "installer": {
